@@ -1,0 +1,45 @@
+/* Responsive Image Strip Gallery — public styles */
+
+.risg-root {
+  position: relative;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.risg-root *,
+.risg-root *::before,
+.risg-root *::after {
+  box-sizing: border-box;
+}
+
+.risg-container,
+.risg-root .gallery-container {
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.risg-item,
+.risg-root .gallery-strips-item {
+  position: absolute !important;
+  margin: 0 !important;
+  padding: 0;
+  overflow: hidden;
+}
+
+.risg-item img,
+.risg-root .gallery-strips-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+}
+
+.risg-container::after,
+.risg-root .gallery-container::after {
+  content: '';
+  display: block;
+  clear: both;
+}

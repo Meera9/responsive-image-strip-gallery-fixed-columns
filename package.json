@@ -1,0 +1,116 @@
+{
+  "name": "@meerathanki09/image-strip-gallery",
+  "version": "1.0.0",
+  "description": "Framework-agnostic responsive fixed-column image strip gallery. Works with React, Next.js, Vue, Nuxt, Angular, Svelte, and vanilla JS.",
+  "author": "Mirali Thanki <https://github.com/Meera9>",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "gallery",
+    "image-gallery",
+    "responsive-gallery",
+    "responsive",
+    "strip-gallery",
+    "image-strip-gallery",
+    "fixed-columns",
+    "fixed-column-gallery",
+    "flexbox-gallery",
+    "photo-gallery",
+    "photo-strip",
+    "fade-in",
+    "javascript-gallery",
+    "html-css-gallery",
+    "squarespace",
+    "squarespace-gallery",
+    "squarespace-custom-gallery",
+    "wordpress",
+    "react",
+    "react-gallery",
+    "nextjs",
+    "next.js",
+    "vue",
+    "vue-gallery",
+    "nuxt",
+    "angular",
+    "svelte",
+    "vanilla-js",
+    "framework-agnostic",
+    "ssr",
+    "portrait-landscape",
+    "unsplash"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Meera9/responsive-image-strip-gallery-fixed-columns.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Meera9/responsive-image-strip-gallery-fixed-columns/issues"
+  },
+  "homepage": "https://github.com/Meera9/responsive-image-strip-gallery-fixed-columns#readme",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "squarespace",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "build": "vite build && node scripts/copy-css.mjs",
+    "dev": "vite",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0",
+    "vue": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vite-plugin-dts": "^4.4.0",
+    "vue": "^3.5.13"
+  }
+}
