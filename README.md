@@ -6,13 +6,54 @@ Perfect for **Squarespace**, **WordPress**, **React**, **Next.js**, **Vue**, **N
 
 ---
 
+## Why this package exists
+
+Squarespace’s built-in **section / masonry gallery** types do **not** keep **portrait and landscape** images on the **same horizontal row**.
+
+Images stack in columns with different heights, so row baselines break. You cannot get a clean strip where mixed orientations share one aligned line.
+
+### The problem — misaligned rows
+
+In a typical masonry / section gallery, red guidelines show how portrait and landscape tiles fail to share a single row edge:
+
+![Squarespace masonry gallery — portrait and landscape not aligned in one row](./docs/problem-misaligned-rows.png)
+
+### What people often try instead
+
+Force every thumbnail into the **same crop box** (uniform grid). Rows look tidy, but landscape shots get cropped and composition is lost:
+
+![Uniform cropped grid — same box size, images cropped](./docs/uniform-cropped-grid-example.png)
+
+### The solution this package provides
+
+A **fixed-column strip gallery**:
+
+- Same number of images per row (e.g. 6 desktop, 2 mobile)
+- Each row shares **one height**
+- Widths follow each image’s aspect ratio
+- **Portrait + landscape sit in the same row**, fully aligned — without forcing a crop box
+
+That is the gap this npm package (and the Squarespace copy-paste version) was built to fill.
+
+Related: [Squarespace Forum — strip gallery with portrait & landscape](https://forum.squarespace.com/topic/339316-strips-layout-gallery-mix-with-potrait-and-landscape-with-6-column-with-6-images-same-alignment/#comment-876114)
+
+---
+
 ## Demo preview
 
-![Responsive Image Strip Gallery — full demo](https://raw.githubusercontent.com/Meera9/responsive-image-strip-gallery-fixed-columns/main/docs/demo-full.png)
+**Before → after (animated):** Squarespace/masonry style first (portrait + landscape, but not aligned), then this package (same images, aligned strip rows).
 
-![Responsive Image Strip Gallery — strip layout](https://raw.githubusercontent.com/Meera9/responsive-image-strip-gallery-fixed-columns/main/docs/demo-strip.png)
+![Problem vs solution GIF](./docs/demo-problem-vs-solution.gif)
 
-![Responsive Image Strip Gallery — desktop close-up](https://raw.githubusercontent.com/Meera9/responsive-image-strip-gallery-fixed-columns/main/docs/demo-desktop.png)
+| Problem (masonry) | Solution (this package) |
+| --- | --- |
+| ![Misaligned masonry rows](./docs/compare-problem-masonry.png) | ![Aligned strip rows](./docs/compare-solution-strip.png) |
+
+![Responsive Image Strip Gallery — full demo](./docs/demo-full.png)
+
+![Responsive Image Strip Gallery — strip layout](./docs/demo-strip.png)
+
+![Responsive Image Strip Gallery — desktop close-up](./docs/demo-desktop.png)
 
 ---
 
@@ -271,14 +312,6 @@ Squarespace / HTML demo:
 # open squarespace/index.html
 # or: python3 -m http.server 5174 --directory squarespace
 ```
-
----
-
-## Why this exists
-
-Squarespace’s built-in **Strip Gallery** does not support a true **fixed-column** layout when mixing **portrait and landscape** images. This project was built to fill that gap with custom HTML, CSS, and JavaScript — and now also ships as a public npm package for modern frameworks.
-
-Related discussion: [Squarespace Forum — strips layout with portrait & landscape](https://forum.squarespace.com/topic/339316-strips-layout-gallery-mix-with-potrait-and-landscape-with-6-column-with-6-images-same-alignment/#comment-876114)
 
 ---
 

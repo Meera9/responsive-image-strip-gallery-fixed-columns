@@ -1,7 +1,7 @@
 {
   "name": "@meerathanki09/image-strip-gallery",
   "version": "1.0.0",
-  "description": "Framework-agnostic responsive fixed-column image strip gallery. Works with React, Next.js, Vue, Nuxt, Angular, Svelte, and vanilla JS.",
+  "description": "Fixed-column image strip gallery that keeps portrait and landscape images aligned in the same row — built for Squarespace gaps, also works with React, Next.js, Vue, Angular, and vanilla JS.",
   "author": "Mirali Thanki <https://github.com/Meera9>",
   "license": "MIT",
   "publishConfig": {
